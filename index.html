@@ -48,6 +48,7 @@
           <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
           <li class="nav-item"><a class="nav-link" href="#achievements">Achivements</a></li>
           <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#feedback">Feedback</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Your Boyfriend <i class="fas fa-heart me-2"></i></a>
           </li>
         </ul>
@@ -384,6 +385,99 @@
   </div>
   <!-- Image Modal - End -->
 
+  <!-- Feedback Form - Start -->
+  <section id="feedback" class="py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center">
+          <h2 class="section-title">Let Me Hear Your Feedback</h2>
+          <p class="lead mb-5">Your thoughts mean the world to me 💌</p>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="row g-4">
+            <div class="col-md-12 text-center">
+              <div class="skill-card">
+                <div class="skill-icon">
+                  <i class="fas fa-star"></i>
+                </div>
+                <h5>Monthly Feedback</h5>
+                <p>Evaluate your boyfriend 💕</p>
+
+                <!-- Message when feedback is locked -->
+                <div id="feedbackMessage" class="mb-3"></div>
+
+                <!-- Feedback button (opens modal) -->
+                <button id="feedbackBtn" class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#feedbackModal"
+                  disabled>
+                  Open Feedback Form
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Feedback Form - End -->
+
+  <!-- Feedback Modal -->
+  <div class="modal fade" id="feedbackModal" tabindex="-1" aria-labelledby="feedbackModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content rounded-4 shadow">
+        <div class="modal-header">
+          <h5 class="modal-title" id="feedbackModalLabel">Your Honest Feedback 💌</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form id="feedbackForm">
+
+            <!-- Rating -->
+            <div class="mb-3">
+              <label class="form-label">How was I this month?</label>
+              <select class="form-select" required>
+                <option value="">Choose...</option>
+                <option value="amazing">Amazing 🌟</option>
+                <option value="good">Good 😊</option>
+                <option value="ok">Okay 😐</option>
+                <option value="bad">Needs Improvement 🙈</option>
+              </select>
+            </div>
+
+            <!-- Favorite moment -->
+            <div class="mb-3">
+              <label class="form-label">What was your favorite moment with me this month? 💖</label>
+              <textarea class="form-control" rows="2" placeholder="Write something sweet..." required></textarea>
+            </div>
+
+            <!-- Improvement suggestion -->
+            <div class="mb-3">
+              <label class="form-label">One thing I can improve on 🛠️</label>
+              <textarea class="form-control" rows="2" placeholder="Be honest, I can handle it 😉" required></textarea>
+            </div>
+
+            <!-- Love score -->
+            <div class="mb-3">
+              <label class="form-label">How much do you love me (1-10)? ❤️</label>
+              <input type="range" class="form-range" min="1" max="10" value="10"
+                oninput="this.nextElementSibling.value = this.value">
+              <output>10</output>
+            </div>
+
+            <!-- Surprise question -->
+            <div class="mb-3">
+              <label class="form-label">If you could describe me in one word, what would it be? ✨</label>
+              <input type="text" class="form-control" placeholder="One word..." required>
+            </div>
+
+            <button type="submit" class="btn btn-custom w-100">Send Feedback</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Contact Section - Start -->
   <section id="contact" class="py-5">
     <div class="container">
@@ -518,6 +612,9 @@
     </div>
   </div>
   <!-- Love Letter Modal - End -->
+  <!-- Contact Section - End -->
+
+
 
   <div class="back-to-top" id="backToTop">
     <div class="arrow"></div>
@@ -532,6 +629,26 @@
   <!-- Footer - End -->
   <script type="module" src="/src/main.js"></script>
   <script>
+    const today = new Date();
+    const lastDay = new Date(today.getFullYear(), today.getMonth() + 1, 0).getDate();
+    const feedbackBtn = document.getElementById("feedbackBtn");
+    const feedbackMessage = document.getElementById("feedbackMessage");
+
+    if (today.getDate() === lastDay) {
+      feedbackBtn.disabled = false;
+      feedbackMessage.innerHTML = "<span class='text-success'>✨ Feedback form is now open! ✨</span>";
+    } else {
+      feedbackBtn.disabled = true;
+      feedbackMessage.innerHTML = "⏳ Feedback will unlock at the end of the month!";
+    }
+
+    // Handle form submit
+    document.getElementById("feedbackForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      alert("Thank you for your feedback, my love ❤️");
+      document.getElementById("feedbackForm").reset();
+      bootstrap.Modal.getInstance(document.getElementById('feedbackModal')).hide();
+    });
     // Preloader functionality with network fallback
     function hidePreloader() {
       const preloader = document.getElementById('preloader');
