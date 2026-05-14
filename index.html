@@ -44,12 +44,39 @@
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="#about">About Her</a></li>
-          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-          <li class="nav-item"><a class="nav-link" href="#achievements">Achivements</a></li>
-          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
-          <li class="nav-item"><a class="nav-link" href="#feedback">Feedback</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Your Boyfriend <i class="fas fa-heart me-2"></i></a>
+          <!-- Dropdown About Her -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              About Malisa
+            </a>
+            <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="aboutDropdown">
+              <li><a class="dropdown-item" href="#about">About Her</a></li>
+              <li><a class="dropdown-item" href="#skills">Skills & Talents</a></li>
+              <li><a class="dropdown-item" href="#achievements">Achievements</a></li>
+            </ul>
+          </li>
+          
+          <!-- Dropdown Our Story -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="storyDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Our Story
+            </a>
+            <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="storyDropdown">
+              <li><a class="dropdown-item" href="#gallery">Photo Gallery</a></li>
+              <li><a class="dropdown-item" href="#memories">Our Memories</a></li>
+              <li><a class="dropdown-item" href="#promises">My Promises</a></li>
+            </ul>
+          </li>
+
+          <!-- Dropdown Your Boyfriend -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="boyfriendDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Your Boyfriend <i class="fas fa-heart ms-1"></i>
+            </a>
+            <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="boyfriendDropdown">
+              <li><a class="dropdown-item" href="#contact">Contact Me</a></li>
+              <li><a class="dropdown-item" href="#feedback">Give Feedback</a></li>
+            </ul>
           </li>
         </ul>
       </div>
@@ -96,6 +123,31 @@
   </section>
   <!-- Hero Section - End -->
 
+  <!-- Countdown Timer - Start -->
+  <section class="countdown-section">
+    <div class="container">
+      <p class="countdown-text">Countdown to our special moment... 💖</p>
+      <div class="countdown-container" id="annivCountdown">
+        <div class="countdown-item">
+          <span class="countdown-number" id="cdDays">00</span>
+          <span class="countdown-label">Days</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number" id="cdHours">00</span>
+          <span class="countdown-label">Hours</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number" id="cdMinutes">00</span>
+          <span class="countdown-label">Minutes</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number" id="cdSeconds">00</span>
+          <span class="countdown-label">Seconds</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Countdown Timer - End -->
   <!-- About Section - Start -->
   <section id="about" class="py-5">
     <div class="container">
@@ -106,7 +158,7 @@
       </div>
       <div class="row align-items-center">
         <div class="col-lg-6">
-          <h4 class="text-primary mb-3">The One & Only</h4>
+          <h4 class="mb-3" style="font-family: 'Birthstone', cursive; font-size: 3.5rem; color: var(--primary-color);">The One & Only</h4>
           <p class="mb-4">Malisa Maisarah is not just a girlfriend - she's a masterpiece of kindness,
             intelligence, and beauty. With her infectious laugh and caring heart, she transforms ordinary moments into
             extraordinary memories.</p>
@@ -339,34 +391,40 @@
     <div class="container">
       <div class="row">
         <div class="col-12 text-center">
-          <h2 class="section-title">Portfolio Highlights</h2>
-          <p class="lead mb-5">A showcase of beautiful moments and memories</p>
+          <h2 class="section-title">Captured Moments of Us</h2>
+          <p class="lead mb-5">Every picture tells a story of our love</p>
         </div>
       </div>
       <div class="row g-4">
         <div class="col-lg-4 col-md-6">
-          <img src="/assets/img/gallery/1.jpg" loading="lazy" alt="Adventure" class="gallery-img"
-            onclick="openImageModal(this.src, this.alt)">
+          <div class="gallery-item" onclick="openImageModal(0)">
+            <img src="/assets/img/gallery/1.jpg" loading="lazy" alt="Beautiful Moment 1" class="gallery-img">
+          </div>
         </div>
         <div class="col-lg-4 col-md-6">
-          <img src="/assets/img/gallery/2.jpg" loading="lazy" alt="Nature" class="gallery-img"
-            onclick="openImageModal(this.src, this.alt)">
+          <div class="gallery-item" onclick="openImageModal(1)">
+            <img src="/assets/img/gallery/2.jpg" loading="lazy" alt="Beautiful Moment 2" class="gallery-img">
+          </div>
         </div>
         <div class="col-lg-4 col-md-6">
-          <img src="/assets/img/gallery/3.jpg" loading="lazy" alt="Sunset" class="gallery-img"
-            onclick="openImageModal(this.src, this.alt)">
+          <div class="gallery-item" onclick="openImageModal(2)">
+            <img src="/assets/img/gallery/3.jpg" loading="lazy" alt="Beautiful Moment 3" class="gallery-img">
+          </div>
         </div>
         <div class="col-lg-4 col-md-6">
-          <img src="/assets/img/gallery/4.jpg" loading="lazy" alt="City" class="gallery-img"
-            onclick="openImageModal(this.src, this.alt)">
+          <div class="gallery-item" onclick="openImageModal(3)">
+            <img src="/assets/img/gallery/4.jpg" loading="lazy" alt="Beautiful Moment 4" class="gallery-img">
+          </div>
         </div>
         <div class="col-lg-4 col-md-6">
-          <img src="/assets/img/gallery/5.jpg" loading="lazy" alt="Mountains" class="gallery-img"
-            onclick="openImageModal(this.src, this.alt)">
+          <div class="gallery-item" onclick="openImageModal(4)">
+            <img src="/assets/img/gallery/5.jpg" loading="lazy" alt="Beautiful Moment 5" class="gallery-img">
+          </div>
         </div>
         <div class="col-lg-4 col-md-6">
-          <img src="/assets/img/gallery/6.jpg" loading="lazy" alt="Beach" class="gallery-img"
-            onclick="openImageModal(this.src, this.alt)">
+          <div class="gallery-item" onclick="openImageModal(5)">
+            <img src="/assets/img/gallery/6.jpg" loading="lazy" alt="Beautiful Moment 6" class="gallery-img">
+          </div>
         </div>
       </div>
     </div>
@@ -384,6 +442,236 @@
     </div>
   </div>
   <!-- Image Modal - End -->
+
+  <!-- Memories Section - Start -->
+  <section id="memories" class="memories-section">
+    <div class="memories-decor decor-1"><i class="fas fa-heart"></i></div>
+    <div class="memories-decor decor-2"><i class="fas fa-heart"></i></div>
+    
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center">
+          <h2 class="section-title">Our Precious Memories</h2>
+          <p class="lead mb-5">Setiap gambar menceritakan seribu satu kenangan terindah kita.</p>
+        </div>
+      </div>
+
+      <div class="row align-items-center">
+        <!-- Column 1: Slideshow -->
+        <div class="col-lg-7 mb-5 mb-lg-0">
+          <div class="memories-container">
+            <div class="slideshow-wrapper" id="memoriesSlideshow">
+              <!-- Slide 1 -->
+              <div class="slide active">
+                <img src="/assets/anniversary-slideshow/1.jpg" alt="Memory 1">
+                <div class="slide-overlay">
+                  <h4 class="slide-title">Where It All Began</h4>
+                  <p class="slide-desc">Moment yang takkan pernah saya lupakan. Terima kasih kerana memberi peluang untuk mengenali awak.</p>
+                </div>
+              </div>
+              
+              <!-- Slide 2 -->
+              <div class="slide">
+                <img src="/assets/anniversary-slideshow/2.jpg" alt="Memory 2">
+                <div class="slide-overlay">
+                  <h4 class="slide-title">Our Sweetest Escapes</h4>
+                  <p class="slide-desc">Setiap kembara dengan awak adalah pengembaraan yang paling bermakna dalam hidup saya.</p>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="slide">
+                <img src="/assets/anniversary-slideshow/3.jpg" alt="Memory 3">
+                <div class="slide-overlay">
+                  <h4 class="slide-title">Laughter & Joy</h4>
+                  <p class="slide-desc">Terima kasih kerana sentiasa membuatkan saya tersenyum walaupun di hari yang suram.</p>
+                </div>
+              </div>
+
+              <!-- Slide 4 -->
+              <div class="slide">
+                <img src="/assets/anniversary-slideshow/4.jpg" alt="Memory 4">
+                <div class="slide-overlay">
+                  <h4 class="slide-title">Unforgettable Moments</h4>
+                  <p class="slide-desc">Setiap saat yang kita lalui bersama adalah kenangan yang tak terlupakan.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="slideshow-nav">
+              <div class="nav-btn prev-btn" id="prevSlide"><i class="fas fa-chevron-left"></i></div>
+              <div class="nav-btn next-btn" id="nextSlide"><i class="fas fa-chevron-right"></i></div>
+            </div>
+
+            <!-- Indicators -->
+            <div class="slide-indicators" id="slideIndicators">
+              <div class="indicator active"></div>
+              <div class="indicator"></div>
+              <div class="indicator"></div>
+              <div class="indicator"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: Timeline -->
+        <div class="col-lg-5">
+          <div class="ps-lg-4">
+            <h3 class="mb-4" style="font-family: 'Birthstone', cursive; font-size: 3rem; color: var(--primary-color);">Our Story Timeline</h3>
+            <div class="timeline">
+              <!-- Milestone 1 -->
+              <div class="timeline-item">
+                <span class="timeline-date">15 May 2025</span>
+                <h5 class="timeline-title">The First Meeting</h5>
+                <p class="timeline-desc">Hari pertama kita berjumpa dekat HSAAS dan dunia saya mula berubah warna.</p>
+              </div>
+
+              <!-- Milestone 2 -->
+              <div class="timeline-item">
+                <span class="timeline-date">June 2025</span>
+                <h5 class="timeline-title">First Date</h5>
+                <p class="timeline-desc">Naik cruise sama-sama dekat Putrajaya.</p>
+              </div>
+
+              <!-- Milestone 3 -->
+              <div class="timeline-item">
+                <span class="timeline-date">December 2025</span>
+                <h5 class="timeline-title">First Trip Together</h5>
+                <p class="timeline-desc">Jalan-jalan ke KL untuk food hunting</p>
+              </div>
+
+              <!-- Milestone 4 -->
+              <div class="timeline-item">
+                <span class="timeline-date">15 May 2026</span>
+                <h5 class="timeline-title">1st Anniversary</h5>
+                <p class="timeline-desc">Best year of my life! thank you sayang sebab hadir dalam hidup saya!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center mt-5">
+        <p class="text-muted italic">"I look at you and see the rest of my life in front of my eyes."</p>
+      </div>
+    </div>
+  </section>
+  <!-- Memories Section - End -->
+
+  <!-- Promises Section - Start -->
+  <section id="promises" class="promises-section">
+    <i class="fas fa-heart promises-bg-heart" style="top: 10%; left: 5%;"></i>
+    <i class="fas fa-heart promises-bg-heart" style="bottom: 10%; right: 5%;"></i>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center">
+          <h2 class="section-title">My Promises to You</h2>
+          <p class="lead mb-5">Janji manis saya untuk tahun-tahun yang akan datang.</p>
+        </div>
+      </div>
+
+      <div class="promises-grid">
+        <!-- Promise 1 -->
+        <div class="promise-card">
+          <i class="fas fa-shield-alt promise-icon"></i>
+          <p class="promise-text">"Saya berjanji akan sentiasa melindungi dan menjaga hati awak dengan penuh kasih sayang."</p>
+          <div class="promise-footer">Forever Protector</div>
+        </div>
+
+        <!-- Promise 2 -->
+        <div class="promise-card">
+          <i class="fas fa-hand-holding-heart promise-icon"></i>
+          <p class="promise-text">"Saya berjanji akan sentiasa ada di sisi awak, dalam waktu senang mahupun susah."</p>
+          <div class="promise-footer">Constant Support</div>
+        </div>
+
+        <!-- Promise 3 -->
+        <div class="promise-card">
+          <i class="fas fa-smile-beam promise-icon"></i>
+          <p class="promise-text">"Saya berjanji akan terus berusaha untuk menjadi punca senyuman dan kebahagiaan awak setiap hari."</p>
+          <div class="promise-footer">Happiness Maker</div>
+        </div>
+
+        <!-- Promise 4 -->
+        <div class="promise-card">
+          <i class="fas fa-seedling promise-icon"></i>
+          <p class="promise-text">"Saya berjanji akan sentiasa belajar untuk menjadi pasangan yang lebih baik untuk kita berdua."</p>
+          <div class="promise-footer">Growing Together</div>
+        </div>
+
+        <!-- Promise 5 -->
+        <div class="promise-card">
+          <i class="fas fa-infinity promise-icon"></i>
+          <p class="promise-text">"Saya berjanji cinta saya pada awak takkan pernah pudar, malah akan semakin kuat setiap hari."</p>
+          <div class="promise-footer">Eternal Love</div>
+        </div>
+
+        <!-- Promise 6 -->
+        <div class="promise-card">
+          <i class="fas fa-star promise-icon"></i>
+          <p class="promise-text">"Saya berjanji akan sentiasa menyokong setiap impian dan cita-cita yang awak ingin capai."</p>
+          <div class="promise-footer">Biggest Fan</div>
+        </div>
+
+        <!-- Promise 7 -->
+        <div class="promise-card">
+          <i class="fas fa-comments promise-icon"></i>
+          <p class="promise-text">"Saya berjanji akan sentiasa menjadi pendengar setia dan berusaha memahami setiap perasaan awak."</p>
+          <div class="promise-footer">Deep Connection</div>
+        </div>
+
+        <!-- Promise 8 -->
+        <div class="promise-card">
+          <i class="fas fa-home promise-icon"></i>
+          <p class="promise-text">"Saya berjanji akan menjadi tempat yang paling selamat untuk awak berkongsi segalanya."</p>
+          <div class="promise-footer">Safe Haven</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Promises Section - End -->
+
+  <!-- Contact Section - Start -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center">
+          <h2 class="section-title">Get In Touch With Your Boyfriend</h2>
+          <p class="lead mb-5">Ready to experience the magic? Here's how to reach your beloved boyfriend</p>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="row g-4">
+            <div class="col-md-6 text-center">
+              <div class="skill-card">
+                <div class="skill-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <h5>You Got A Letter!</h5>
+                <p>It's From Your Boyfriend Go Check Out</p>
+                <button class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#loveLetterModal">Open Love
+                  Letter</button>
+              </div>
+            </div>
+            <div class="col-md-6 text-center">
+              <div class="skill-card">
+                <div class="skill-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <h5>Boyfriend Contact List</h5>
+                <p>You Know Where To Find Me</p>
+                <button class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#socialMediaModal">24/7 Boyfriend
+                  Hotline</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Contact Section - End -->
 
   <!-- Feedback Form - Start -->
   <section id="feedback" class="py-5">
@@ -478,45 +766,6 @@
     </div>
   </div>
 
-  <!-- Contact Section - Start -->
-  <section id="contact" class="py-5">
-    <div class="container">
-      <div class="row">
-        <div class="col-12 text-center">
-          <h2 class="section-title">Get In Touch With Your Boyfriend</h2>
-          <p class="lead mb-5">Ready to experience the magic? Here's how to reach your beloved boyfriend</p>
-        </div>
-      </div>
-      <div class="row justify-content-center">
-        <div class="col-lg-8">
-          <div class="row g-4">
-            <div class="col-md-6 text-center">
-              <div class="skill-card">
-                <div class="skill-icon">
-                  <i class="fas fa-envelope"></i>
-                </div>
-                <h5>You Got A Letter!</h5>
-                <p>It's From Your Boyfriend Go Check Out</p>
-                <button class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#loveLetterModal">Open Love
-                  Letter</button>
-              </div>
-            </div>
-            <div class="col-md-6 text-center">
-              <div class="skill-card">
-                <div class="skill-icon">
-                  <i class="fas fa-phone"></i>
-                </div>
-                <h5>Boyfriend Contact List</h5>
-                <p>You Know Where To Find Me</p>
-                <button class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#socialMediaModal">24/7 Boyfriend
-                  Hotline</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
   <!-- Social Media Modal with Photo - Start -->
   <div class="modal fade" id="socialMediaModal" tabindex="-1" aria-labelledby="socialMediaModalLabel"
     aria-hidden="true">
@@ -615,6 +864,54 @@
   <!-- Contact Section - End -->
 
 
+
+  <!-- Anniversary Popup - Start -->
+  <canvas id="confettiCanvas"></canvas>
+  <div id="anniversaryOverlay" style="display:none;">
+    <div class="anniv-card" id="annivCard">
+      <div class="anniv-ribbon"></div>
+
+      <!-- Floating hearts inside card -->
+      <span class="anniv-float-heart" style="left:10%; animation-delay:0.5s; animation-duration:3.5s;">💗</span>
+      <span class="anniv-float-heart" style="left:30%; animation-delay:1.2s; animation-duration:4s;">💕</span>
+      <span class="anniv-float-heart" style="left:60%; animation-delay:0.8s; animation-duration:3.8s;">❤️</span>
+      <span class="anniv-float-heart" style="left:80%; animation-delay:1.8s; animation-duration:4.2s;">💖</span>
+      <span class="anniv-float-heart" style="left:45%; animation-delay:2.5s; animation-duration:3.2s;">💝</span>
+
+      <span class="anniv-badge">🎊</span>
+      <div class="anniv-year-pill">✨ 1st Anniversary ✨</div>
+      <h2 class="anniv-title">Happy Anniversary!</h2>
+      <p class="anniv-names"><span>Ahmad Aiman</span> &amp; <span>Malisa Maisarah</span></p>
+
+      <div class="anniv-divider">💞</div>
+
+      <p class="anniv-message">
+        Setahun bersama, seribu kenangan indah. Terima kasih kerana menjadi cahaya
+        dalam setiap hari yang dilalui bersama. Semoga cinta kita kekal abadi
+        dan setiap hari semakin indah. 💕
+      </p>
+
+      <div class="anniv-stats">
+        <div class="anniv-stat">
+          <span class="anniv-stat-num" id="annivDays">365</span>
+          <span class="anniv-stat-label">Hari 🌙</span>
+        </div>
+        <div class="anniv-stat">
+          <span class="anniv-stat-num">∞</span>
+          <span class="anniv-stat-label">Cinta 💖</span>
+        </div>
+        <div class="anniv-stat">
+          <span class="anniv-stat-num">1</span>
+          <span class="anniv-stat-label">Tahun 🎂</span>
+        </div>
+      </div>
+
+      <button class="anniv-close-btn" id="annivCloseBtn">
+        🎉 Terima Kasih, Sayang!
+      </button>
+    </div>
+  </div>
+  <!-- Anniversary Popup - End -->
 
   <div class="back-to-top" id="backToTop">
     <div class="arrow"></div>
@@ -746,25 +1043,24 @@
     const modalCaption = document.getElementById('modalCaption');
     let currentImageIndex = 0;
     const galleryImages = [
-      { src: '/assets/img/gallery/1.jpg', alt: 'Adventure' },
-      { src: '/assets/img/gallery/2.jpg', alt: 'Nature' },
-      { src: '/assets/img/gallery/3.jpg', alt: 'Sunset' },
-      { src: '/assets/img/gallery/4.jpg', alt: 'City' },
-      { src: '/assets/img/gallery/5.jpg', alt: 'Mountains' },
-      { src: '/assets/img/gallery/6.jpg', alt: 'Beach' }
+      { src: '/assets/img/gallery/1.jpg', alt: 'Your Radiant Smile ✨' },
+      { src: '/assets/img/gallery/2.jpg', alt: 'Pure Elegance 👗' },
+      { src: '/assets/img/gallery/3.jpg', alt: 'The Way You Look At Me 💖' },
+      { src: '/assets/img/gallery/4.jpg', alt: 'Simply Stunning 🌟' },
+      { src: '/assets/img/gallery/5.jpg', alt: 'My Favorite View 👸' },
+      { src: '/assets/img/gallery/6.jpg', alt: 'The Heart of My World 🌎' }
     ];
 
-    function openImageModal(imageSrc, altText) {
-      // Find the index of the clicked image
-      currentImageIndex = galleryImages.findIndex(img => img.src === imageSrc);
-      if (currentImageIndex === -1) currentImageIndex = 0;
-
+    function openImageModal(index) {
+      currentImageIndex = index;
       updateModalImage();
       imageModal.style.display = 'block';
+      document.body.style.overflow = 'hidden'; // Prevent scrolling
     }
 
     function closeImageModal() {
       imageModal.style.display = 'none';
+      document.body.style.overflow = 'auto'; // Restore scrolling
     }
 
     function changeImage(direction) {
@@ -853,6 +1149,253 @@
         behavior: 'smooth'
       });
     });
+
+    // =============================================
+    // ANNIVERSARY POPUP & CONFETTI
+    // =============================================
+    (function () {
+      const ANNIV_MONTH = 4; // 0-indexed: 4 = May
+      const ANNIV_DAY   = 15;
+
+      const overlay  = document.getElementById('anniversaryOverlay');
+      const card     = document.getElementById('annivCard');
+      const closeBtn = document.getElementById('annivCloseBtn');
+      const canvas   = document.getElementById('confettiCanvas');
+      const ctx      = canvas.getContext('2d');
+
+      // Calculate days together
+      const startDate  = new Date(2025, 4, 15);
+      const today      = new Date();
+      const diffDays   = Math.floor((today - startDate) / (1000 * 60 * 60 * 24));
+      const annivDaysEl = document.getElementById('annivDays');
+      if (annivDaysEl) annivDaysEl.textContent = diffDays;
+
+      // --- Confetti engine ---
+      const COLORS = [
+        '#ff6b9d','#ff8e53','#ffeaa7','#74b9ff',
+        '#a29bfe','#fd79a8','#fdcb6e','#00cec9'
+      ];
+
+      let particles = [];
+      let animId;
+      let running = false;
+
+      function resizeCanvas() {
+        canvas.width  = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+
+      function Particle() {
+        this.x     = Math.random() * canvas.width;
+        this.y     = -20;
+        this.w     = (Math.random() * 10) + 6;
+        this.h     = (Math.random() * 6)  + 4;
+        this.color = COLORS[Math.floor(Math.random() * COLORS.length)];
+        this.vx    = (Math.random() - 0.5) * 3;
+        this.vy    = (Math.random() * 3) + 2;
+        this.angle = Math.random() * Math.PI * 2;
+        this.spin  = (Math.random() - 0.5) * 0.15;
+        this.alpha = 1;
+      }
+
+      Particle.prototype.update = function () {
+        this.x     += this.vx;
+        this.y     += this.vy;
+        this.angle += this.spin;
+        this.vy    += 0.04; // gravity
+        if (this.y > canvas.height) this.alpha -= 0.05;
+      };
+
+      Particle.prototype.draw = function () {
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, this.alpha);
+        ctx.translate(this.x, this.y);
+        ctx.rotate(this.angle);
+        ctx.fillStyle = this.color;
+        ctx.fillRect(-this.w / 2, -this.h / 2, this.w, this.h);
+        ctx.restore();
+      };
+
+      let spawnCount = 0;
+
+      function loop() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // Spawn burst at start
+        if (spawnCount < 180) {
+          for (let i = 0; i < 6; i++) particles.push(new Particle());
+          spawnCount++;
+        }
+
+        particles = particles.filter(p => p.alpha > 0);
+        particles.forEach(p => { p.update(); p.draw(); });
+
+        if (running) animId = requestAnimationFrame(loop);
+      }
+
+      function startConfetti() {
+        resizeCanvas();
+        canvas.style.display = 'block';
+        running = true;
+        spawnCount = 0;
+        particles  = [];
+        loop();
+        // Stop spawning new ones after 8s; let existing ones fall
+        setTimeout(() => { spawnCount = 9999; }, 8000);
+      }
+
+      function stopConfetti() {
+        running = false;
+        cancelAnimationFrame(animId);
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        canvas.style.display = 'none';
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+
+      // --- Show popup logic ---
+      function showAnniversaryPopup() {
+        overlay.style.display = 'flex';
+        // Trigger CSS animations (needs display:flex first)
+        requestAnimationFrame(() => {
+          overlay.style.animation = 'overlayFadeIn 0.8s ease forwards';
+        });
+        startConfetti();
+      }
+
+      function closeAnniversaryPopup() {
+        overlay.classList.add('closing');
+        card.classList.add('closing');
+        stopConfetti();
+        setTimeout(() => {
+          overlay.style.display = 'none';
+          overlay.classList.remove('closing');
+          card.classList.remove('closing');
+        }, 500);
+      }
+
+      closeBtn.addEventListener('click', closeAnniversaryPopup);
+      overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) closeAnniversaryPopup();
+      });
+
+      // Show on anniversary date (May 15)
+      const now = new Date();
+      const isAnniversary = (now.getMonth() === ANNIV_MONTH && now.getDate() === 15);
+
+      if (isAnniversary) {
+        // Wait for preloader to finish (≈2.5s) then show popup
+        setTimeout(showAnniversaryPopup, 3000);
+      }
+    })();
+
+    // =============================================
+    // MEMORIES SLIDESHOW LOGIC
+    // =============================================
+    (function() {
+      const slideshow = document.getElementById('memoriesSlideshow');
+      const slides = slideshow.querySelectorAll('.slide');
+      const indicators = document.getElementById('slideIndicators').querySelectorAll('.indicator');
+      const prevBtn = document.getElementById('prevSlide');
+      const nextBtn = document.getElementById('nextSlide');
+      
+      let currentSlide = 0;
+      let slideInterval;
+
+      function showSlide(index) {
+        // Remove active class from current slide and indicator
+        slides[currentSlide].classList.remove('active');
+        indicators[currentSlide].classList.remove('active');
+        
+        // Update current slide index
+        currentSlide = (index + slides.length) % slides.length;
+        
+        // Add active class to new slide and indicator
+        slides[currentSlide].classList.add('active');
+        indicators[currentSlide].classList.add('active');
+      }
+
+      function nextSlide() {
+        showSlide(currentSlide + 1);
+      }
+
+      function prevSlide() {
+        showSlide(currentSlide - 1);
+      }
+
+      function startAutoPlay() {
+        stopAutoPlay();
+        slideInterval = setInterval(nextSlide, 5000);
+      }
+
+      function stopAutoPlay() {
+        if (slideInterval) clearInterval(slideInterval);
+      }
+
+      // Event Listeners
+      nextBtn.addEventListener('click', () => {
+        nextSlide();
+        startAutoPlay(); // Reset timer on manual click
+      });
+
+      prevBtn.addEventListener('click', () => {
+        prevSlide();
+        startAutoPlay(); // Reset timer on manual click
+      });
+
+      indicators.forEach((indicator, index) => {
+        indicator.addEventListener('click', () => {
+          showSlide(index);
+          startAutoPlay();
+        });
+      });
+
+      // Pause auto-play on hover
+      slideshow.addEventListener('mouseenter', stopAutoPlay);
+      slideshow.addEventListener('mouseleave', startAutoPlay);
+
+      // Start the slideshow
+      startAutoPlay();
+    })();
+
+    // =============================================
+    // ANNIVERSARY COUNTDOWN LOGIC
+    // =============================================
+    (function() {
+      const targetDate = new Date('May 15, 2026 00:00:00').getTime();
+
+      function updateCountdown() {
+        const now = new Date().getTime();
+        const distance = targetDate - now;
+
+        // Time calculations
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        // Display results
+        const dEl = document.getElementById('cdDays');
+        const hEl = document.getElementById('cdHours');
+        const mEl = document.getElementById('cdMinutes');
+        const sEl = document.getElementById('cdSeconds');
+
+        if(dEl) dEl.textContent = days < 0 ? '00' : String(days).padStart(2, '0');
+        if(hEl) hEl.textContent = hours < 0 ? '00' : String(hours).padStart(2, '0');
+        if(mEl) mEl.textContent = minutes < 0 ? '00' : String(minutes).padStart(2, '0');
+        if(sEl) sEl.textContent = seconds < 0 ? '00' : String(seconds).padStart(2, '0');
+
+        // If countdown finished
+        if (distance < 0) {
+          const textEl = document.querySelector('.countdown-text');
+          if(textEl) textEl.textContent = "Happy Anniversary, My Love! 🎉💖";
+          clearInterval(timerInterval);
+        }
+      }
+
+      const timerInterval = setInterval(updateCountdown, 1000);
+      updateCountdown(); // Initial call
+    })();
   </script>
 </body>
 

@@ -11,7 +11,8 @@
     color: #000000 !important;
     /* make links white on glass */
     font-weight: 500;
-    transition: color 0.3s ease;
+    transition: all 0.3s ease;
+    margin: 0 5px;
 }
 
 navbar .nav-link:hover,
@@ -31,7 +32,36 @@ navbar .nav-link:hover,
     color: var(--primary-color) !important;
 }
 
-.navbar-brand {
-    font-weight: bold;
-    color: var(--primary-color) !important;
+/* Dropdown Styling */
+.dropdown-menu {
+    background: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border: none;
+    border-radius: 15px;
+    padding: 10px;
+    margin-top: 15px !important;
 }
+
+.dropdown-item {
+    border-radius: 8px;
+    padding: 8px 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+    background-color: rgba(255, 107, 157, 0.1);
+    color: var(--primary-color);
+    transform: translateX(5px);
+}
+
+/* Mobile Toggle */
+.navbar-toggler {
+    border: none;
+    padding: 0;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}

@@ -1,27 +1,28 @@
-import viteLogo from '/vite.svg'
-import AOS from 'aos';
-import 'aos/dist/aos.css'; // You can also use <link> for styles
-import 'bootstrap/dist/css/bootstrap.min.css';
-import 'bootstrap/dist/js/bootstrap.bundle.min.js';
-
+import viteLogo from "/vite.svg";
+import AOS from "aos";
+import "aos/dist/aos.css"; // You can also use <link> for styles
+import "bootstrap/dist/css/bootstrap.min.css";
+import "bootstrap/dist/js/bootstrap.bundle.min.js";
 
 // CSS
-import '/assets/css/main.css';
-import '/assets/css/scrollbar.css';
-import '/assets/css/navbar.css';
-import '/assets/css/backtotop.css';
-import '/assets/css/hero.css';
-import '/assets/css/profileimage.css';
-import '/assets/css/gallery.css';
-import '/assets/css/custom-button.css';
-import '/assets/css/skill-card.css';
-import '/assets/css/floating-heart.css';
-import '/assets/css/achivement.css';
-import '/assets/css/statistic.css';
-import '/assets/css/preloader.css';
-import '/assets/css/social-modal.css';
-import '/assets/css/love-letter.css';
-
+import "/assets/css/main.css";
+import "/assets/css/scrollbar.css";
+import "/assets/css/navbar.css";
+import "/assets/css/backtotop.css";
+import "/assets/css/hero.css";
+import "/assets/css/profileimage.css";
+import "/assets/css/gallery.css";
+import "/assets/css/custom-button.css";
+import "/assets/css/skill-card.css";
+import "/assets/css/floating-heart.css";
+import "/assets/css/achivement.css";
+import "/assets/css/statistic.css";
+import "/assets/css/preloader.css";
+import "/assets/css/social-modal.css";
+import "/assets/css/love-letter.css";
+import "/assets/css/anniversary.css";
+import "/assets/css/slideshow.css";
+import "/assets/css/promises.css";
 
 // AOS.init();
 // // You can also pass an optional settings object
@@ -37,7 +38,6 @@ import '/assets/css/love-letter.css';
 //     debounceDelay: 50, // the delay on debounce used while resizing window (advanced)
 //     throttleDelay: 99, // the delay on throttle used while scrolling the page (advanced)
 
-
 //     // Settings that can be overridden on per-element basis, by `data-aos-*` attributes:
 //     offset: 120, // offset (in px) from the original trigger point
 //     delay: 0, // values from 0 to 3000, with step 50ms
@@ -47,5 +47,3 @@ import '/assets/css/love-letter.css';
 //     mirror: true, // whether elements should animate out while scrolling past them
 //     anchorPlacement: 'top-bottom', // defines which position of the element regarding to window should trigger the animation
 // });
-
-
